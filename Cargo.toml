@@ -1,10 +1,10 @@
 [package]
 name = "sbpf-coverage"
-version = "0.2.12"
+version = "0.3.0"
 authors = ["Boris Astardzhiev <boris.astardzhiev@gmail.com>", "Samuel Moelius <sam@moeli.us>"]
 description = "Maps SBPF execution traces to source code for test coverage and trace disassembly of Solana programs"
 edition = "2024"
-license = "AGPL-3.0"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/LimeChain/sbpf-coverage"
 homepage = "https://limechain.tech"
 readme = "README.md"
